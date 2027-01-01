@@ -13,7 +13,7 @@ public abstract partial class Handler : Node
     /// <summary>
     /// Apply current behavior of the entity based on state
     /// </summary>
-    public void ApplyBehaviors()
+    public override void _PhysicsProcess(double delta)
     {
         foreach (var entity in Entities)
             Sense(entity);
